@@ -9,9 +9,8 @@ public class Main {
         Player p = new Player(sc.next());
         System.out.println(p);
 
-        GameLoop game = new GameLoop();
+        GameLoop game = new GameLoop(sc);
         game.getMap();
         
-        sc.close();
     }
 }
